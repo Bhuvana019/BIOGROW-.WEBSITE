@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BioGrow – Smart Biofertilizer Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="BioGrow Home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#1B4332"/>
+            <path d="M18 27V15" stroke="#D8F3DC" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M18 18C18 12.5 22.5 9 27.5 9.5C27.5 14.8 23.8 18.8 18 18Z" fill="#52B788"/>
+            <path d="M18 20.5C18 15.8 13.8 12.5 9 13C9 17.8 12.6 21.2 18 20.5Z" fill="#95D5B2"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>BioGrow</strong>
+          <small>Smart Biofertilizer</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#calculator" class="nav-link">Calculator</a>
+        <a href="#crops" class="nav-link">Crops</a>
+        <a href="#fertilizers" class="nav-link">Fertilizers</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#calculator" class="btn btn-sm btn-primary nav-cta">Start Calculating</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Precision Organic Farming</span>
+          <h1>Grow Better with Smart Fertilizer Calculations</h1>
+          <p class="hero-subtitle">
+            Calculate exact biofertilizer quantities for your farmland in seconds. Select your crop,
+            choose a biofertilizer, enter your land area in Acres, Hectares, or Cents, and get
+            verified dosage rates with step-by-step application guidance.
+          </p>
+          <div class="hero-actions">
+            <a href="#calculator" id="startCalculatingBtn" class="btn btn-primary btn-lg">
+              Start Calculating
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#crops" class="btn btn-outline btn-lg">Explore 9 Crops</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-pill">
+              <strong>9 Major Crops</strong>
+              <span>Cereals, Fruits, Veg, Legumes &amp; Cash</span>
+            </div>
+            <div class="stat-pill">
+              <strong>4 Biofertilizers</strong>
+              <span>Verified TNAU &amp; ICAR-NCOF rates</span>
+            </div>
+            <div class="stat-pill">
+              <strong>3 Land Units</strong>
+              <span>Live Acres, Hectares &amp; Cents math</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-card">
+            <img
+              src="images/hero.jpg"
+              alt="Golden agricultural farmland at sunrise"
+              loading="eager"
+            />
+            <div class="hero-floating-badge">
+              <span class="badge-dot"></span>
+              <div>
+                <strong>Science-Backed Dosage</strong>
+                <small>Verified extension rates • No guesswork</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits of Biofertilizers -->
+    <section class="section benefits-section" aria-labelledby="benefitsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Why Biofertilizers?</span>
+          <h2 id="benefitsHeading">Sustainable Nutrition for Healthier Soils &amp; Higher Yields</h2>
+          <p>Living microbial inoculants naturally enrich your soil ecosystem while lowering chemical input costs.</p>
+        </div>
+
+        <div class="benefits-layout">
+          <div class="benefits-image reveal">
+            <img
+              src="images/benefits.jpg"
+              alt="Freshly harvested organic vegetables from fertile farmland"
+              loading="lazy"
+            />
+          </div>
+          <div class="benefits-grid">
+            <article class="benefit-card reveal">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22V12M12 12C12 7 16 4 20 4c0 4-3 8-8 8ZM12 14C12 9.5 8 6.5 4 7c0 4 3 7.5 8 7Z"/>
+                </svg>
+              </div>
+              <h3>Natural Nitrogen &amp; Phosphorus</h3>
+              <p>Fixes atmospheric nitrogen and unlocks bound soil phosphorus so crops absorb nutrients steadily.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                </svg>
+              </div>
+              <h3>Improves Soil Structure</h3>
+              <p>Boosts beneficial microbial activity, water retention, and root-zone aeration over multiple seasons.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M14.5 9a2.5 2.5 0 0 0-5 0c0 2 5 2 5 4.5a2.5 2.5 0 0 1-5 0M12 6v12"/>
+                </svg>
+              </div>
+              <h3>Reduces Chemical Costs</h3>
+              <p>Can supplement 20–25% of synthetic nitrogen and phosphorus requirements without harming soil health.</p>
+            </article>
+            <article class="benefit-card reveal">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+              <h3>Eco-Safe &amp; Residue-Free</h3>
+              <p>Protects groundwater and beneficial insects while supporting stronger root vigor and stress tolerance.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Biofertilizer Calculator -->
+    <section class="section calculator-section" id="calculator" aria-labelledby="calcHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Interactive Tool</span>
+          <h2 id="calcHeading">Biofertilizer Dosage Calculator</h2>
+          <p>
+            Formula: <code>Required Quantity = Land Area × Recommended Fertilizer Dose</code>
+          </p>
+        </div>
+
+        <div class="calculator-grid">
+          <form class="calc-card reveal" id="calculatorForm" novalidate>
+            <div class="form-group">
+              <label for="cropSelect">Select Crop</label>
+              <select id="cropSelect" name="crop" required>
+                <option value="">-- Choose a crop --</option>
+                <option value="Rice">Rice (Cereal)</option>
+                <option value="Wheat">Wheat (Cereal)</option>
+                <option value="Maize">Maize (Cereal)</option>
+                <option value="Tomato">Tomato (Vegetable)</option>
+                <option value="Banana">Banana (Fruit)</option>
+                <option value="Groundnut">Groundnut (Legume / Oilseed)</option>
+                <option value="Soybean">Soybean (Legume / Oilseed)</option>
+                <option value="Sugarcane">Sugarcane (Cash Crop)</option>
+                <option value="Cotton">Cotton (Cash Crop)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="fertilizerSelect">Select Biofertilizer</label>
+              <select id="fertilizerSelect" name="fertilizer" required>
+                <option value="">-- Choose a biofertilizer --</option>
+                <option value="Rhizobium">Rhizobium (Legumes)</option>
+                <option value="Azotobacter">Azotobacter (Non-Legumes)</option>
+                <option value="Azospirillum">Azospirillum (Cereals &amp; Horticulture)</option>
+                <option value="PSB">PSB (Phosphate Solubilizing Bacteria)</option>
+              </select>
+            </div>
+
+            <div class="compatibility-hint" id="compatibilityHint" hidden></div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="landAreaInput">Land Area</label>
+                <input
+                  type="number"
+                  id="landAreaInput"
+                  name="land_area"
+                  placeholder="e.g. 2.5"
+                  step="any"
+                  min="0.01"
+                  max="100000"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="landUnitSelect">Land Unit</label>
+                <select id="landUnitSelect" name="land_unit" required>
+                  <option value="Acres">Acres</option>
+                  <option value="Hectares">Hectares</option>
+                  <option value="Cents">Cents</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="live-conversion" id="liveConversion" hidden></div>
+
+            <div class="form-error" id="formError" role="alert" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg" id="calculateBtn">
+                Calculate Quantity
+              </button>
+              <button type="button" class="btn btn-secondary btn-lg" id="resetBtn">
+                Reset
+              </button>
+            </div>
+
+            <p class="form-footnote">
+              Rates are sourced from TNAU Crop Production Guide &amp; ICAR-NCOF PGS-India guidelines.
+              If a validated rate is unavailable, BioGrow alerts you instead of inventing a dose.
+            </p>
+          </form>
+
+          <!-- Calculation Result Panel -->
+          <div class="result-card reveal" id="resultPanel" aria-live="polite">
+            <div class="result-placeholder" id="resultPlaceholder">
+              <div class="placeholder-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <rect x="8" y="6" width="32" height="36" rx="5" />
+                  <rect x="14" y="12" width="20" height="7" rx="2" />
+                  <circle cx="16" cy="26" r="1.5" fill="currentColor" />
+                  <circle cx="24" cy="26" r="1.5" fill="currentColor" />
+                  <circle cx="32" cy="26" r="1.5" fill="currentColor" />
+                  <circle cx="16" cy="33" r="1.5" fill="currentColor" />
+                  <circle cx="24" cy="33" r="1.5" fill="currentColor" />
+                  <circle cx="32" cy="33" r="1.5" fill="currentColor" />
+                </svg>
+              </div>
+              <h3>Ready to Calculate</h3>
+              <p>
+                Select your crop, biofertilizer, and land area on the left, then click
+                <strong>Calculate Quantity</strong> to see your exact dosage, packets required, and application guide.
+              </p>
+            </div>
+
+            <div class="result-content" id="resultContent" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Crop Information -->
+    <section class="section crops-section" id="crops" aria-labelledby="cropsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Crop Guide</span>
+          <h2 id="cropsHeading">Supported Crops &amp; Growing Essentials</h2>
+          <p>Filter by crop group or search to inspect soil preferences, seasons, and compatible biofertilizers.</p>
+        </div>
+
+        <div class="crops-toolbar reveal">
+          <div class="filter-pills" id="cropFilterPills" role="tablist" aria-label="Filter crops by category">
+            <button type="button" class="filter-pill active" data-category="All">All Crops (9)</button>
+            <button type="button" class="filter-pill" data-category="Cereals">Cereals</button>
+            <button type="button" class="filter-pill" data-category="Fruits & Vegetables">Fruits &amp; Veg</button>
+            <button type="button" class="filter-pill" data-category="Legumes & Oilseeds">Legumes &amp; Oilseeds</button>
+            <button type="button" class="filter-pill" data-category="Cash Crops">Cash Crops</button>
+          </div>
+          <div class="crop-search-wrap">
+            <input
+              type="search"
+              id="cropSearchInput"
+              placeholder="Search crops or biofertilizers..."
+              aria-label="Search crops"
+            />
+          </div>
+        </div>
+
+        <div class="cards-grid crops-grid" id="cropsGrid">
+          <!-- Populated dynamically from /api/info -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Fertilizer Information -->
+    <section class="section fertilizers-section" id="fertilizers" aria-labelledby="fertilizersHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Biofertilizer Directory</span>
+          <h2 id="fertilizersHeading">Know Your Biofertilizers</h2>
+          <p>Understand how each beneficial microorganism works, where it fits, and how to handle it safely.</p>
+        </div>
+
+        <div class="cards-grid fertilizers-grid" id="fertilizersGrid">
+          <!-- Populated dynamically from /api/info -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculation History -->
+    <section class="section history-section" id="history" aria-labelledby="historyHeading">
+      <div class="container">
+        <div class="history-header reveal">
+          <div>
+            <span class="eyebrow">Saved in SQLite</span>
+            <h2 id="historyHeading">Calculation History</h2>
+            <p>Recent calculations are automatically saved. Entries marked <em>Sample</em> are demonstration data.</p>
+          </div>
+          <div class="history-header-actions">
+            <div class="history-summary" id="historySummary"></div>
+            <button type="button" class="btn btn-danger-outline" id="clearHistoryBtn">
+              Clear History
+            </button>
+          </div>
+        </div>
+
+        <div class="history-card reveal">
+          <div class="table-responsive">
+            <table class="history-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Crop</th>
+                  <th>Fertilizer</th>
+                  <th>Land Area</th>
+                  <th>Calculated Quantity</th>
+                  <th class="th-action">Action</th>
+                </tr>
+              </thead>
+              <tbody id="historyBody">
+                <tr>
+                  <td colspan="6" class="empty-cell">Loading calculation history...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about" aria-labelledby="aboutHeading">
+      <div class="container about-grid">
+        <div class="about-content reveal">
+          <span class="eyebrow">About BioGrow</span>
+          <h2 id="aboutHeading">Built for Practical, Data-Honest Agriculture</h2>
+          <p>
+            BioGrow helps farmers, students, and agronomists convert field areas accurately across
+            <strong>Hectares, Acres, and Cents</strong> and apply verified biofertilizer dosages without guesswork.
+          </p>
+          <p>
+            All crop-specific dosage rates are referenced from published agricultural extension guidelines
+            (TNAU Crop Production Guide / Agritech Portal and ICAR-NCOF PGS-India). Whenever a crop–fertilizer combination has no
+            validated rate—such as <em>Rhizobium</em> on non-legume crops—BioGrow explicitly advises consulting
+            the product label or a local agricultural expert.
+          </p>
+        </div>
+        <div class="about-highlights reveal">
+          <div class="highlight-box">
+            <strong>1 Hectare</strong>
+            <span>= 2.471 Acres = 247.11 Cents</span>
+          </div>
+          <div class="highlight-box">
+            <strong>1 Acre</strong>
+            <span>= 100 Cents = 0.4047 Hectares</span>
+          </div>
+          <div class="highlight-box">
+            <strong>Sample Demo Data</strong>
+            <span>Initial history rows are clearly marked as sample demonstration records.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="10" fill="#2D6A4F"/>
+              <path d="M18 27V15" stroke="#D8F3DC" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M18 18C18 12.5 22.5 9 27.5 9.5C27.5 14.8 23.8 18.8 18 18Z" fill="#52B788"/>
+              <path d="M18 20.5C18 15.8 13.8 12.5 9 13C9 17.8 12.6 21.2 18 20.5Z" fill="#95D5B2"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <strong>BioGrow</strong>
+            <small>Smart Biofertilizer Calculator</small>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Empowering sustainable farming with accurate, transparent biofertilizer calculations.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#calculator">Calculator</a></li>
+          <li><a href="#crops">Crops</a></li>
+          <li><a href="#fertilizers">Fertilizers</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact (Sample Demo Info)</h4>
+        <ul class="footer-contact">
+          <li>Email: support@biogrow-demo.example</li>
+          <li>Helpline: +91 1800-000-0123 (Demo)</li>
+          <li>Location: AgriTech Innovation Hub, Coimbatore</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 BioGrow – Smart Biofertilizer Calculator. For agricultural demonstration and planning; always verify with your product label.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
